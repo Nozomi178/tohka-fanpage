@@ -18,18 +18,31 @@
     html { scroll-behavior: smooth; }
 
     body {
-      background: var(--bg);
+      background-color: var(--bg);
       color: var(--ink);
       font-family: Georgia, "Times New Roman", serif;
       font-size: 17px;
       line-height: 1.75;
       -webkit-font-smoothing: antialiased;
+
+      /* Background dengan overlay lembut agar teks tetap terbaca */
+      background-image:
+        linear-gradient(rgba(247, 245, 242, 0.86), rgba(247, 245, 242, 0.86)),
+        url("assets/images/tohka-7-bg.png");
+      background-size: cover;
+      background-position: center top;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
     }
 
     .wrap {
       max-width: 640px;
       margin: 0 auto;
       padding: 64px 24px 96px;
+      background: rgba(247, 245, 242, 0.72);
+      border-left: 1px solid rgba(217, 212, 204, 0.6);
+      border-right: 1px solid rgba(217, 212, 204, 0.6);
+      backdrop-filter: blur(2px);
     }
 
     /* Header sederhana */
@@ -136,7 +149,7 @@
       margin-bottom: 0;
     }
 
-    /* Tombol Show/Hide yang lebih rapi dan tenang */
+    /* Tombol Show/Hide yang tenang */
     .toggle-btn {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       font-size: 0.8rem;
@@ -205,6 +218,10 @@
       header h1 { font-size: 1.8rem; }
       dl { grid-template-columns: 1fr; gap: 2px; }
       dt { margin-top: 10px; }
+
+      body {
+        background-attachment: scroll;
+      }
     }
   </style>
 </head>
