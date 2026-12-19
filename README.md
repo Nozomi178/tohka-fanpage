@@ -1,41 +1,43 @@
 # Tohka Yatogami — Fan Page
 
-Halaman pribadi non-komersial yang dibuat untuk keperluan belajar dan
-sebagai fan page karakter Tohka Yatogami dari seri *Date A Live*.
+A personal, non-commercial page created for learning purposes and as a fan
+page for the character Tohka Yatogami from the *Date A Live* series.
 
 ## Disclaimer
 
-- Proyek ini adalah **fan page tidak resmi** dan **tidak berafiliasi** dengan
-  penulis, penerbit, studio animasi, atau pemegang hak cipta *Date A Live*.
-- Karakter **Tohka Yatogami** (夜刀神 十香) dan seluruh elemen terkait
-  *Date A Live* adalah hak cipta milik **Koushi Tachibana**, **Tsunako**,
-  **Kadokawa / Fujimi Shobo**, dan pihak terkait lainnya.
-- Seluruh ilustrasi yang ditampilkan di halaman ini adalah karya para
-  pembuatnya dan hanya digunakan untuk keperluan pribadi, non-komersial,
-  serta tanpa klaim kepemilikan.
-- Halaman ini tidak menjual produk, tidak memungut biaya, dan tidak
-  dimonetisasi dalam bentuk apa pun.
+- This project is an **unofficial fan page** and is **not affiliated** with
+  the author, publisher, animation studio, or any copyright holders of
+  *Date A Live*.
+- The character **Tohka Yatogami** (夜刀神 十香) and all related *Date A Live*
+  elements are the intellectual property of **Koushi Tachibana**, **Tsunako**,
+  **Kadokawa / Fujimi Shobo**, and other respective rights holders.
+- All illustrations displayed on this page are the works of their respective
+  creators and are used strictly for personal, non-commercial purposes, with
+  no claim of ownership.
+- This page does not sell any products, does not charge any fees, and is not
+  monetized in any way.
 
-## Kredit Ilustrasi
+## Illustration Credits
 
-Ilustrasi diambil dari [Alpha Coders](https://wall.alphacoders.com/) dan
-dikreditkan kepada pembuat aslinya:
+Illustrations are sourced from [Alpha Coders](https://wall.alphacoders.com/)
+and credited to their original creators:
 
-- **Tsunako** — ilustrasi resmi karakter
+- **Tsunako** — official character illustrations
 - **Kikiaryos**
 - **Muztnafi**
 - **DinocoZero**
 
-Jika Anda adalah pemilik hak cipta salah satu karya dan ingin kontennya
-dihapus, silakan hubungi melalui GitHub dan konten akan segera diturunkan.
+If you are the copyright owner of any work featured here and would like it
+removed, please reach out via GitHub and the content will be taken down
+promptly.
 
-## Struktur
+## Structure
 
-- `index.html` — halaman utama
-- `assets/images/` — gambar galeri dan background
+- `index.html` — main page
+- `assets/images/` — gallery images and background
 
-## Lisensi
+## License
 
-Kode HTML/CSS pada repositori ini bebas digunakan untuk keperluan belajar.
-Konten karakter dan ilustrasi tetap tunduk pada hak cipta masing-masing
-pemilik.
+The HTML/CSS code in this repository is free to use for learning purposes.
+Character content and illustrations remain subject to the rights of their
+respective owners.
