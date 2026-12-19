@@ -3,21 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tohka Yatogami — Personal Page</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Noto+Serif+JP:wght@500;700&family=Segoe+UI:wght@400;600&display=swap" rel="stylesheet" />
+  <title>Tohka Yatogami</title>
   <style>
     :root {
-      --bg: #0b0714;
-      --bg-2: #140d24;
-      --card: rgba(26, 18, 40, 0.75);
-      --accent: #b388ff;
-      --accent-2: #7c4dff;
-      --accent-3: #e1bee7;
-      --text: #ece4f7;
-      --muted: #a89bc4;
-      --glow: 0 0 28px rgba(179, 136, 255, 0.35);
+      --bg: #f7f5f2;
+      --ink: #1c1a17;
+      --muted: #6b6560;
+      --line: #d9d4cc;
+      --accent: #7a5c3e;
     }
 
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -25,532 +18,185 @@
     html { scroll-behavior: smooth; }
 
     body {
-      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
-      background:
-        radial-gradient(circle at 20% 0%, #2a1a4a 0%, transparent 45%),
-        radial-gradient(circle at 80% 20%, #1c1035 0%, transparent 50%),
-        linear-gradient(180deg, var(--bg-2), var(--bg));
-      color: var(--text);
-      min-height: 100vh;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 17px;
       line-height: 1.75;
-      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
     }
 
-    /* Partikel dekoratif */
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      background-image:
-        radial-gradient(2px 2px at 15% 25%, rgba(179,136,255,0.5), transparent),
-        radial-gradient(2px 2px at 70% 15%, rgba(225,190,231,0.4), transparent),
-        radial-gradient(1.5px 1.5px at 40% 70%, rgba(179,136,255,0.35), transparent),
-        radial-gradient(2px 2px at 85% 60%, rgba(124,77,255,0.35), transparent),
-        radial-gradient(1.5px 1.5px at 25% 85%, rgba(225,190,231,0.3), transparent);
-      pointer-events: none;
-      z-index: 0;
-      animation: twinkle 6s ease-in-out infinite alternate;
-    }
-
-    @keyframes twinkle {
-      from { opacity: 0.45; }
-      to { opacity: 1; }
-    }
-
-    /* Navigasi */
-    nav {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      backdrop-filter: blur(14px);
-      background: rgba(11, 7, 20, 0.72);
-      border-bottom: 1px solid rgba(179, 136, 255, 0.2);
-    }
-
-    nav ul {
-      max-width: 960px;
+    .wrap {
+      max-width: 640px;
       margin: 0 auto;
-      display: flex;
-      justify-content: center;
-      gap: 6px;
-      padding: 12px 16px;
-      list-style: none;
-      flex-wrap: wrap;
+      padding: 64px 24px 96px;
     }
 
-    nav a {
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 0.85rem;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      padding: 8px 16px;
-      border-radius: 999px;
-      transition: all 0.25s ease;
-    }
-
-    nav a:hover, nav a:focus {
-      color: #fff;
-      background: rgba(124, 77, 255, 0.25);
-      box-shadow: var(--glow);
-    }
-
-    .container {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 40px 20px 80px;
-      position: relative;
-      z-index: 1;
-    }
-
-    /* Hero */
-    header.hero {
-      text-align: center;
-      padding: 70px 24px 60px;
-      background:
-        radial-gradient(circle at 50% 0%, rgba(124,77,255,0.28), transparent 65%),
-        linear-gradient(135deg, rgba(124,77,255,0.12), rgba(179,136,255,0.04));
-      border: 1px solid rgba(179, 136, 255, 0.3);
-      border-radius: 28px;
+    /* Header sederhana */
+    header {
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--line);
       margin-bottom: 48px;
-      position: relative;
-      overflow: hidden;
-      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5), inset 0 0 60px rgba(124, 77, 255, 0.08);
     }
 
-    header.hero::after {
-      content: "";
-      position: absolute;
-      width: 320px;
-      height: 320px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(179,136,255,0.22), transparent 70%);
-      top: -140px;
-      right: -100px;
-      filter: blur(8px);
-      animation: float 8s ease-in-out infinite;
-    }
-
-    @keyframes float {
-      0%, 100% { transform: translateY(0) scale(1); }
-      50% { transform: translateY(18px) scale(1.06); }
-    }
-
-    header.hero h1 {
-      font-family: "Orbitron", "Segoe UI", sans-serif;
-      font-size: clamp(2.2rem, 6vw, 3.6rem);
-      letter-spacing: 4px;
-      background: linear-gradient(90deg, #e1bee7, #b388ff, #d1b3ff, #fff);
-      background-size: 200% auto;
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-      animation: shine 5s linear infinite;
-    }
-
-    @keyframes shine {
-      to { background-position: 200% center; }
-    }
-
-    header.hero .jp {
-      font-family: "Noto Serif JP", serif;
-      font-size: 1.05rem;
-      color: var(--accent-3);
-      letter-spacing: 6px;
-      margin-top: 10px;
-      opacity: 0.9;
-    }
-
-    header.hero .subtitle {
+    header .kicker {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
       color: var(--muted);
-      margin-top: 14px;
-      font-style: italic;
+      margin-bottom: 14px;
+    }
+
+    header h1 {
+      font-size: 2.4rem;
+      font-weight: normal;
+      letter-spacing: -0.5px;
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+
+    header .jp {
+      font-size: 1rem;
+      color: var(--muted);
+      letter-spacing: 4px;
+    }
+
+    /* Bagian */
+    section {
+      margin-bottom: 48px;
+    }
+
+    h2 {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    p { margin-bottom: 14px; }
+
+    /* Daftar */
+    dl {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 8px 20px;
       font-size: 0.95rem;
     }
 
-    .tags {
-      margin-top: 22px;
-      display: flex;
-      justify-content: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .tag {
-      background: rgba(179, 136, 255, 0.14);
-      border: 1px solid rgba(179, 136, 255, 0.4);
-      color: #d9c9ff;
-      padding: 5px 16px;
-      border-radius: 999px;
-      font-size: 0.78rem;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      transition: all 0.25s ease;
-    }
-
-    .tag:hover {
-      background: rgba(124, 77, 255, 0.35);
-      box-shadow: var(--glow);
-      transform: translateY(-2px);
-    }
-
-    /* Statistik */
-    .stats {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-      gap: 16px;
-      margin-bottom: 48px;
-    }
-
-    .stat {
-      background: var(--card);
-      border: 1px solid rgba(179, 136, 255, 0.22);
-      border-radius: 18px;
-      padding: 22px 16px;
-      text-align: center;
-      backdrop-filter: blur(6px);
-      transition: transform 0.25s ease, border-color 0.25s ease;
-    }
-
-    .stat:hover {
-      transform: translateY(-4px);
-      border-color: var(--accent);
-    }
-
-    .stat .num {
-      font-family: "Orbitron", sans-serif;
-      font-size: 1.7rem;
-      color: var(--accent);
-      letter-spacing: 1px;
-    }
-
-    .stat .label {
+    dt {
       color: var(--muted);
-      font-size: 0.78rem;
-      text-transform: uppercase;
-      letter-spacing: 1.5px;
-      margin-top: 4px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 0.82rem;
+      padding-top: 2px;
     }
 
-    /* Kartu umum */
-    .card {
-      background: var(--card);
-      border: 1px solid rgba(179, 136, 255, 0.18);
-      border-radius: 20px;
-      padding: 30px;
-      margin-bottom: 26px;
-      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
-      backdrop-filter: blur(6px);
-      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
-      opacity: 0;
-      transform: translateY(24px);
+    dd { margin: 0; }
+
+    /* Daftar kekuatan */
+    ul {
+      list-style: none;
     }
 
-    .card.visible {
-      opacity: 1;
-      transform: translateY(0);
+    ul li {
+      padding: 10px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 0.95rem;
     }
 
-    .card:hover {
-      transform: translateY(-6px);
-      border-color: var(--accent);
-      box-shadow: 0 16px 50px rgba(124, 77, 255, 0.25);
-    }
+    ul li:last-child { border-bottom: none; }
 
-    .card h2 {
+    ul li strong {
+      font-weight: normal;
       color: var(--accent);
-      font-size: 1.25rem;
-      letter-spacing: 1px;
-      margin-bottom: 16px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-family: "Orbitron", "Segoe UI", sans-serif;
     }
 
-    .card h2::before {
-      content: "";
-      width: 6px;
-      height: 24px;
-      background: linear-gradient(var(--accent), var(--accent-2));
-      border-radius: 3px;
-      box-shadow: var(--glow);
-    }
-
-    ul.list { list-style: none; }
-
-    ul.list li {
-      padding: 7px 0 7px 28px;
-      position: relative;
-      color: var(--text);
-    }
-
-    ul.list li::before {
-      content: "✦";
-      position: absolute;
-      left: 0;
-      color: var(--accent);
-      text-shadow: 0 0 8px rgba(179, 136, 255, 0.8);
-    }
-
-    /* Timeline */
-    .timeline {
-      position: relative;
-      padding-left: 28px;
-    }
-
-    .timeline::before {
-      content: "";
-      position: absolute;
-      left: 6px;
-      top: 6px;
-      bottom: 6px;
-      width: 2px;
-      background: linear-gradient(var(--accent), transparent);
-    }
-
-    .timeline-item {
-      position: relative;
-      padding: 6px 0 18px 16px;
-    }
-
-    .timeline-item::before {
-      content: "";
-      position: absolute;
-      left: -28px;
-      top: 12px;
-      width: 12px;
-      height: 12px;
-      border-radius: 50%;
-      background: var(--accent);
-      box-shadow: 0 0 12px var(--accent);
-    }
-
-    .timeline-item .year {
-      font-family: "Orbitron", sans-serif;
-      color: var(--accent);
-      font-size: 0.85rem;
-      letter-spacing: 1px;
-    }
-
-    .timeline-item .desc {
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    /* Quote */
+    /* Kutipan */
     blockquote {
-      border-left: 4px solid var(--accent-2);
-      padding: 16px 22px;
-      background: rgba(124, 77, 255, 0.1);
-      border-radius: 0 14px 14px 0;
-      color: #e2d4ff;
+      border-left: 2px solid var(--accent);
+      padding-left: 20px;
       font-style: italic;
+      color: #3a3530;
       font-size: 1.05rem;
-      position: relative;
-    }
-
-    blockquote::before {
-      content: "“";
-      position: absolute;
-      top: -10px;
-      left: 12px;
-      font-size: 3rem;
-      color: rgba(179, 136, 255, 0.35);
-      font-family: Georgia, serif;
-    }
-
-    /* Galeri */
-    .gallery {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 14px;
-    }
-
-    .gallery .placeholder {
-      aspect-ratio: 3 / 4;
-      border-radius: 14px;
-      border: 1px dashed rgba(179, 136, 255, 0.4);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--muted);
-      font-size: 0.8rem;
-      background: rgba(124, 77, 255, 0.06);
-      transition: all 0.25s ease;
-    }
-
-    .gallery .placeholder:hover {
-      background: rgba(124, 77, 255, 0.15);
-      border-color: var(--accent);
     }
 
     /* Footer */
     footer {
-      text-align: center;
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 0.8rem;
       color: var(--muted);
-      font-size: 0.82rem;
-      padding: 40px 10px 10px;
-      border-top: 1px solid rgba(179, 136, 255, 0.12);
-      margin-top: 40px;
     }
 
     footer a {
-      color: var(--accent);
-      text-decoration: none;
+      color: inherit;
+      text-decoration: underline;
+      text-underline-offset: 3px;
     }
 
-    footer a:hover { text-decoration: underline; }
-
-    /* Tombol kembali ke atas */
-    #toTop {
-      position: fixed;
-      bottom: 26px;
-      right: 26px;
-      width: 46px;
-      height: 46px;
-      border-radius: 50%;
-      border: 1px solid rgba(179, 136, 255, 0.4);
-      background: rgba(26, 18, 40, 0.85);
-      color: var(--accent);
-      font-size: 1.2rem;
-      cursor: pointer;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      backdrop-filter: blur(8px);
-      transition: all 0.25s ease;
-      z-index: 60;
-    }
-
-    #toTop:hover {
-      background: rgba(124, 77, 255, 0.4);
-      box-shadow: var(--glow);
-      transform: translateY(-3px);
-    }
-
-    /* Responsif */
-    @media (max-width: 600px) {
-      header.hero { padding: 48px 18px 42px; }
-      .card { padding: 22px; }
-      nav a { padding: 6px 12px; font-size: 0.75rem; }
+    @media (max-width: 520px) {
+      .wrap { padding: 40px 18px 72px; }
+      header h1 { font-size: 1.8rem; }
+      dl { grid-template-columns: 1fr; gap: 2px; }
+      dt { margin-top: 10px; }
     }
   </style>
 </head>
 <body>
-
-  <nav>
-    <ul>
-      <li><a href="#tentang">Tentang</a></li>
-      <li><a href="#profil">Profil</a></li>
-      <li><a href="#kekuatan">Kekuatan</a></li>
-      <li><a href="#timeline">Perjalanan</a></li>
-      <li><a href="#galeri">Galeri</a></li>
-      <li><a href="#kutipan">Kutipan</a></li>
-    </ul>
-  </nav>
-
-  <div class="container">
-    <header class="hero">
+  <div class="wrap">
+    <header>
+      <div class="kicker">Fan Page</div>
       <h1>Tohka Yatogami</h1>
       <div class="jp">夜刀神 十香</div>
-      <p class="subtitle">The Princess of Date A Live</p>
-      <div class="tags">
-        <span class="tag">Spirit</span>
-        <span class="tag">Princess</span>
-        <span class="tag">Sandalphon</span>
-        <span class="tag">Kinako Bread</span>
-      </div>
     </header>
 
-    <div class="stats">
-      <div class="stat">
-        <div class="num">01</div>
-        <div class="label">Spirit Pertama</div>
-      </div>
-      <div class="stat">
-        <div class="num">∞</div>
-        <div class="label">Kekuatan</div>
-      </div>
-      <div class="stat">
-        <div class="num">10</div>
-        <div class="label">Volume Cerita</div>
-      </div>
-      <div class="stat">
-        <div class="num">✦</div>
-        <div class="label">Princess</div>
-      </div>
-    </div>
-
-    <section class="card" id="tentang">
+    <section>
       <h2>Tentang</h2>
       <p>
-        Tohka Yatogami adalah salah satu karakter utama dalam seri
-        <strong>Date A Live</strong>. Ia adalah <em>Spirit</em> pertama yang
-        muncul di dunia dan diakui sebagai "Princess". Meski memiliki kekuatan
-        dahsyat, Tohka memiliki sifat polos, jujur, dan sangat peduli pada
-        orang-orang terdekatnya.
+        Tohka adalah Spirit pertama yang muncul di dunia dalam seri
+        <em>Date A Live</em>. Ia dikenal sebagai "Princess", dengan kekuatan
+        yang sanggup meratakan kota, tetapi memiliki sifat yang jauh lebih
+        sederhana daripada reputasinya: jujur, polos, dan mudah lapar.
+      </p>
+      <p>
+        Hubungannya dengan Shido Itsuka menjadi titik balik dalam cerita,
+        mengubah cara pandangnya terhadap manusia dan dunia yang awalnya
+        asing baginya.
       </p>
     </section>
 
-    <section class="card" id="profil">
-      <h2>Profil Singkat</h2>
-      <ul class="list">
-        <li><strong>Nama:</strong> Tohka Yatogami (夜刀神 十香)</li>
-        <li><strong>Julukan:</strong> Princess (Kekuatan Spirit)</li>
-        <li><strong>Senjata:</strong> <em>Sandalphon</em> — pedang raksasa</li>
-        <li><strong>Makanan favorit:</strong> Kinako bread (roti kacang)</li>
-        <li><strong>Sifat:</strong> Polos, setia, mudah lapar</li>
+    <section>
+      <h2>Profil</h2>
+      <dl>
+        <dt>Nama</dt>
+        <dd>Tohka Yatogami (夜刀神 十香)</dd>
+        <dt>Julukan</dt>
+        <dd>Princess</dd>
+        <dt>Senjata</dt>
+        <dd>Sandalphon</dd>
+        <dt>Makanan favorit</dt>
+        <dd>Kinako bread</dd>
+        <dt>Sifat</dt>
+        <dd>Polos, setia, mudah lapar</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Kekuatan</h2>
+      <ul>
+        <li><strong>Sandalphon</strong> — pedang suci yang memanggil badai energi.</li>
+        <li><strong>Kekuatan fisik</strong> — satu tebasan cukup untuk meruntuhkan bangunan.</li>
+        <li><strong>Regenerasi</strong> — pulih cepat setelah pertarungan.</li>
+        <li><strong>Mode Inversed</strong> — kekuatan meningkat saat emosinya memuncak.</li>
       </ul>
     </section>
 
-    <section class="card" id="kekuatan">
-      <h2>Kekuatan &amp; Kemampuan</h2>
-      <ul class="list">
-        <li><strong>Sandalphon</strong> — pedang suci yang bisa memanggil badai energi</li>
-        <li><strong>Kekuatan fisik</strong> — mampu menghancurkan bangunan dengan satu tebasan</li>
-        <li><strong>Regenerasi</strong> — pemulihan cepat setelah bertarung</li>
-        <li><strong>Mode Angry/Inversed</strong> — kekuatan meningkat saat emosinya memuncak</li>
-      </ul>
-    </section>
-
-    <section class="card" id="timeline">
-      <h2>Perjalanan</h2>
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="year">Kemunculan</div>
-          <div class="desc">Muncul di dunia sebagai Spirit pertama, membawa kehancuran dan keajaiban.</div>
-        </div>
-        <div class="timeline-item">
-          <div class="year">Pertemuan</div>
-          <div class="desc">Bertemu Shido Itsuka, titik awal perubahan hidupnya.</div>
-        </div>
-        <div class="timeline-item">
-          <div class="year">Ikatan</div>
-          <div class="desc">Belajar mengenal dunia manusia, persahabatan, dan rasa peduli.</div>
-        </div>
-        <div class="timeline-item">
-          <div class="year">Perjuangan</div>
-          <div class="desc">Bertarung melindungi orang-orang yang ia sayangi dengan Sandalphon.</div>
-        </div>
-      </div>
-    </section>
-
-    <section class="card" id="galeri">
-      <h2>Galeri</h2>
-      <p style="color: var(--muted); font-size: 0.9rem; margin-bottom: 14px;">
-        Ganti kotak di bawah dengan gambar milik Anda sendiri (misalnya
-        <code>&lt;img src="tohka1.jpg" alt="Tohka"&gt;</code>).
-      </p>
-      <div class="gallery">
-        <div class="placeholder">Gambar 1</div>
-        <div class="placeholder">Gambar 2</div>
-        <div class="placeholder">Gambar 3</div>
-        <div class="placeholder">Gambar 4</div>
-      </div>
-    </section>
-
-    <section class="card" id="kutipan">
+    <section>
       <h2>Kutipan</h2>
       <blockquote>
         "Aku tidak akan membiarkan siapa pun menyakitimu. Itu janjiku."
@@ -558,37 +204,9 @@
     </section>
 
     <footer>
-      Dibuat untuk keperluan pribadi · Fan page Tohka Yatogami ·
-      <a href="https://github.com/Nozomi178" target="_blank" rel="noopener">Nozomi178</a>
+      Dibuat untuk keperluan pribadi. Sumber karakter: Date A Live.
+      <a href="https://github.com/Nozomi178">Nozomi178</a>
     </footer>
   </div>
-
-  <button id="toTop" aria-label="Kembali ke atas">↑</button>
-
-  <script>
-    // Animasi muncul saat scroll
-    const cards = document.querySelectorAll(".card");
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("visible");
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.12 }
-    );
-    cards.forEach((card) => observer.observe(card));
-
-    // Tombol kembali ke atas
-    const toTop = document.getElementById("toTop");
-    window.addEventListener("scroll", () => {
-      toTop.style.display = window.scrollY > 400 ? "flex" : "none";
-    });
-    toTop.addEventListener("click", () => {
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    });
-  </script>
 </body>
 </html>
