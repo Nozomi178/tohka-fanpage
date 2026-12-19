@@ -1,212 +1,25 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tohka Yatogami</title>
-  <style>
-    :root {
-      --bg: #f7f5f2;
-      --ink: #1c1a17;
-      --muted: #6b6560;
-      --line: #d9d4cc;
-      --accent: #7a5c3e;
-    }
-
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      background: var(--bg);
-      color: var(--ink);
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 17px;
-      line-height: 1.75;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .wrap {
-      max-width: 640px;
-      margin: 0 auto;
-      padding: 64px 24px 96px;
-    }
-
-    /* Header sederhana */
-    header {
-      padding-bottom: 32px;
-      border-bottom: 1px solid var(--line);
-      margin-bottom: 48px;
-    }
-
-    header .kicker {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      font-size: 12px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: 14px;
-    }
-
-    header h1 {
-      font-size: 2.4rem;
-      font-weight: normal;
-      letter-spacing: -0.5px;
-      line-height: 1.15;
-      margin-bottom: 10px;
-    }
-
-    header .jp {
-      font-size: 1rem;
-      color: var(--muted);
-      letter-spacing: 4px;
-    }
-
-    /* Bagian */
-    section {
-      margin-bottom: 48px;
-    }
-
-    h2 {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: 16px;
-    }
-
-    p { margin-bottom: 14px; }
-
-    /* Daftar */
-    dl {
-      display: grid;
-      grid-template-columns: 140px 1fr;
-      gap: 8px 20px;
-      font-size: 0.95rem;
-    }
-
-    dt {
-      color: var(--muted);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      font-size: 0.82rem;
-      padding-top: 2px;
-    }
-
-    dd { margin: 0; }
-
-    /* Daftar kekuatan */
-    ul {
-      list-style: none;
-    }
-
-    ul li {
-      padding: 10px 0;
-      border-bottom: 1px solid var(--line);
-      font-size: 0.95rem;
-    }
-
-    ul li:last-child { border-bottom: none; }
-
-    ul li strong {
-      font-weight: normal;
-      color: var(--accent);
-    }
-
-    /* Kutipan */
-    blockquote {
-      border-left: 2px solid var(--accent);
-      padding-left: 20px;
-      font-style: italic;
-      color: #3a3530;
-      font-size: 1.05rem;
-    }
-
-    /* Footer */
-    footer {
-      margin-top: 64px;
-      padding-top: 24px;
-      border-top: 1px solid var(--line);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      font-size: 0.8rem;
-      color: var(--muted);
-    }
-
-    footer a {
-      color: inherit;
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-
-    @media (max-width: 520px) {
-      .wrap { padding: 40px 18px 72px; }
-      header h1 { font-size: 1.8rem; }
-      dl { grid-template-columns: 1fr; gap: 2px; }
-      dt { margin-top: 10px; }
-    }
-  </style>
-</head>
-<body>
-  <div class="wrap">
-    <header>
-      <div class="kicker">Fan Page</div>
-      <h1>Tohka Yatogami</h1>
-      <div class="jp">夜刀神 十香</div>
-    </header>
-
-    <section>
-      <h2>Tentang</h2>
-      <p>
-        Tohka adalah Spirit pertama yang muncul di dunia dalam seri
-        <em>Date A Live</em>. Ia dikenal sebagai "Princess", dengan kekuatan
-        yang sanggup meratakan kota, tetapi memiliki sifat yang jauh lebih
-        sederhana daripada reputasinya: jujur, polos, dan mudah lapar.
-      </p>
-      <p>
-        Hubungannya dengan Shido Itsuka menjadi titik balik dalam cerita,
-        mengubah cara pandangnya terhadap manusia dan dunia yang awalnya
-        asing baginya.
-      </p>
-    </section>
-
-    <section>
-      <h2>Profil</h2>
-      <dl>
-        <dt>Nama</dt>
-        <dd>Tohka Yatogami (夜刀神 十香)</dd>
-        <dt>Julukan</dt>
-        <dd>Princess</dd>
-        <dt>Senjata</dt>
-        <dd>Sandalphon</dd>
-        <dt>Makanan favorit</dt>
-        <dd>Kinako bread</dd>
-        <dt>Sifat</dt>
-        <dd>Polos, setia, mudah lapar</dd>
-      </dl>
-    </section>
-
-    <section>
-      <h2>Kekuatan</h2>
-      <ul>
-        <li><strong>Sandalphon</strong> — pedang suci yang memanggil badai energi.</li>
-        <li><strong>Kekuatan fisik</strong> — satu tebasan cukup untuk meruntuhkan bangunan.</li>
-        <li><strong>Regenerasi</strong> — pulih cepat setelah pertarungan.</li>
-        <li><strong>Mode Inversed</strong> — kekuatan meningkat saat emosinya memuncak.</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Kutipan</h2>
-      <blockquote>
-        "Aku tidak akan membiarkan siapa pun menyakitimu. Itu janjiku."
-      </blockquote>
-    </section>
-
-    <footer>
-      Dibuat untuk keperluan pribadi. Sumber karakter: Date A Live.
-      <a href="https://github.com/Nozomi178">Nozomi178</a>
-    </footer>
+<section>
+  <h2>Galeri</h2>
+  <div class="gallery">
+    <figure>
+      <img src="https://images7.alphacoders.com/740/thumb-1920-740167.png" alt="Tohka Yatogami" loading="lazy" />
+      <figcaption>Art by Kikiaryos · via Alpha Coders</figcaption>
+    </figure>
+    <figure>
+      <img src="https://images.alphacoders.com/735/thumb-1920-735973.jpg" alt="Tohka Yatogami" loading="lazy" />
+      <figcaption>Art by Tsunako · via Alpha Coders</figcaption>
+    </figure>
+    <figure>
+      <img src="https://images4.alphacoders.com/682/thumb-1920-682260.jpg" alt="Tohka Yatogami" loading="lazy" />
+      <figcaption>Art by Tsunako · via Alpha Coders</figcaption>
+    </figure>
+    <figure>
+      <img src="https://images6.alphacoders.com/811/thumb-1920-811098.jpg" alt="Tohka Yatogami" loading="lazy" />
+      <figcaption>Art by Muztnafi · via Alpha Coders</figcaption>
+    </figure>
+    <figure>
+      <img src="https://images3.alphacoders.com/795/thumb-1920-795312.png" alt="Tohka Yatogami" loading="lazy" />
+      <figcaption>Art by Tsunako · via Alpha Coders</figcaption>
+    </figure>
   </div>
-</body>
-</html>
+</section>
