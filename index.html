@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tohka Yatogami — Personal Page</title>
+  <style>
+    :root {
+      --bg: #0f0a1a;
+      --card: #1a1228;
+      --accent: #b388ff;
+      --accent-2: #7c4dff;
+      --text: #e8e0f5;
+      --muted: #a89bc4;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top, #24163d 0%, var(--bg) 60%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(135deg, rgba(124,77,255,0.15), rgba(179,136,255,0.05));
+      border: 1px solid rgba(179,136,255,0.25);
+      border-radius: 20px;
+      margin-bottom: 30px;
+    }
+
+    header h1 {
+      font-size: 2.6rem;
+      letter-spacing: 2px;
+      background: linear-gradient(90deg, #d1b3ff, #b388ff, #e1bee7);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    header p {
+      color: var(--muted);
+      margin-top: 8px;
+      font-style: italic;
+    }
+
+    /* Card */
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(179,136,255,0.18);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.35);
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+    }
+
+    .card h2 {
+      color: var(--accent);
+      font-size: 1.3rem;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card h2::before {
+      content: "";
+      width: 6px;
+      height: 22px;
+      background: linear-gradient(var(--accent), var(--accent-2));
+      border-radius: 3px;
+    }
+
+    ul { list-style: none; }
+
+    ul li {
+      padding: 6px 0 6px 26px;
+      position: relative;
+      color: var(--text);
+    }
+
+    ul li::before {
+      content: "✦";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+    }
+
+    /* Quote */
+    blockquote {
+      border-left: 4px solid var(--accent-2);
+      padding: 12px 18px;
+      background: rgba(124,77,255,0.08);
+      border-radius: 0 12px 12px 0;
+      color: #d9c9ff;
+      font-style: italic;
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 30px 10px 10px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: rgba(179,136,255,0.15);
+      border: 1px solid rgba(179,136,255,0.35);
+      color: #d1b3ff;
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      margin: 4px 4px 0 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Tohka Yatogami</h1>
+      <p>「夜刀神 十香」 — The Princess of Date A Live</p>
+      <div style="margin-top:14px;">
+        <span class="tag">Spirit</span>
+        <span class="tag">Princess</span>
+        <span class="tag">Sandalphon</span>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>Tentang</h2>
+      <p>
+        Tohka Yatogami adalah salah satu karakter utama dalam seri
+        <strong>Date A Live</strong>. Ia adalah <em>Spirit</em> pertama yang
+        muncul di dunia dan diakui sebagai "Princess". Meski memiliki kekuatan
+        dahsyat, Tohka memiliki sifat polos, jujur, dan sangat peduli pada
+        orang-orang terdekatnya.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Profil Singkat</h2>
+      <ul>
+        <li>Nama: Tohka Yatogami (夜刀神 十香)</li>
+        <li>Julukan: Princess (Kekuatan Spirit)</li>
+        <li>Senjata: <em>Sandalphon</em> — pedang raksasa</li>
+        <li>Makanan favorit: Kinako bread (roti kacang)</li>
+        <li>Sifat: Polos, setia, mudah lapar</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Kekuatan &amp; Kemampuan</h2>
+      <ul>
+        <li><strong>Sandalphon</strong> — pedang suci yang bisa memanggil badai energi</li>
+        <li><strong>Kekuatan fisik</strong> — mampu menghancurkan bangunan dengan satu tebasan</li>
+        <li><strong>Regenerasi</strong> — pemulihan cepat setelah bertarung</li>
+        <li><strong>Mode Angry/Inversed</strong> — kekuatan meningkat saat emosinya memuncak</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Kutipan</h2>
+      <blockquote>
+        "Aku tidak akan membiarkan siapa pun menyakitimu. Itu janjiku."
+      </blockquote>
+    </section>
+
+    <footer>
+      Dibuat untuk keperluan pribadi · Fan page Tohka Yatogami · GitHub Pages
+    </footer>
+  </div>
+</body>
+</html>
