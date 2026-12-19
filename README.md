@@ -1,2 +1,2 @@
-# tohka.github.io
+# tohka-chan
 Profile Waifu gw
